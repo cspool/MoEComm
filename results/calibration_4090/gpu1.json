@@ -1,0 +1,12 @@
+{
+  "marker": "SINGLE_GPU_CALIBRATION_ONLY",
+  "gpu_index": 1,
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "total_memory_bytes": 25252724736,
+  "buffer_bytes": 268435456,
+  "iterations": 50,
+  "elapsed_ms": 29.912031,
+  "copy_bandwidth_GBps_read_plus_write": 897.416,
+  "empty_kernel_launch_us": 2.194227,
+  "scope": "one physical GPU; not NVLink or multi-GPU"
+}

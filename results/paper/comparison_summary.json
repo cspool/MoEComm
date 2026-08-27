@@ -1,0 +1,58 @@
+[
+  {
+    "baseline": "DeepEP",
+    "end_to_end_geomean": 1.9160535043685252,
+    "end_to_end_maximum": 2.3343350454402154,
+    "marker": "SIMULATED_MULTI_GPU",
+    "moe_geomean": 2.2148527998319016,
+    "moe_maximum": 2.719395070543601
+  },
+  {
+    "baseline": "NVLS",
+    "end_to_end_geomean": 3.3794429444083356,
+    "end_to_end_maximum": 5.291097767891135,
+    "marker": "SIMULATED_MULTI_GPU",
+    "moe_geomean": 4.195805367836338,
+    "moe_maximum": 7.138098628021914
+  },
+  {
+    "baseline": "FasterMoE",
+    "end_to_end_geomean": 1.8350180831534793,
+    "end_to_end_maximum": 2.1475657256222593,
+    "marker": "SIMULATED_MULTI_GPU",
+    "moe_geomean": 2.103732551993937,
+    "moe_maximum": 2.4787281938688377
+  },
+  {
+    "baseline": "Tutel",
+    "end_to_end_geomean": 1.725734764429185,
+    "end_to_end_maximum": 1.9627457005146283,
+    "marker": "SIMULATED_MULTI_GPU",
+    "moe_geomean": 1.9542343784025737,
+    "moe_maximum": 2.196734985499216
+  },
+  {
+    "baseline": "CCFuser",
+    "end_to_end_geomean": 1.6784800379702403,
+    "end_to_end_maximum": 1.9341104175640849,
+    "marker": "SIMULATED_MULTI_GPU",
+    "moe_geomean": 1.8893100901937367,
+    "moe_maximum": 2.0758807533408072
+  },
+  {
+    "baseline": "COMET",
+    "end_to_end_geomean": 1.6468190242833316,
+    "end_to_end_maximum": 1.915020228930389,
+    "marker": "SIMULATED_MULTI_GPU",
+    "moe_geomean": 1.8456980374097567,
+    "moe_maximum": 1.995311265235201
+  },
+  {
+    "baseline": "DualPipe",
+    "end_to_end_geomean": 1.6358037833268775,
+    "end_to_end_maximum": 1.9011997382975083,
+    "marker": "SIMULATED_MULTI_GPU",
+    "moe_geomean": null,
+    "moe_maximum": null
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "completed_simulation_loop": true,
+  "gpu_tot_sim_cycle": 9031,
+  "gpu_tot_sim_insn": 16080,
+  "kernel": "_Z13lud_perimeterPfii",
+  "marker": "FULL_ACCEL_SIM_TRACE_SMOKE",
+  "status": "PASS",
+  "trace": "Rodinia LUD kernel-8 (V100 SASS)"
+}

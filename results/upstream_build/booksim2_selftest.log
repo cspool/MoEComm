@@ -1,0 +1,6 @@
+make: Entering directory '/workspace/MoEComm/third_party/booksim2/src'
+mkdir -p ../../../results/upstream_build/
+g++ -Wall -O2 -std=c++11 -I. dysharp_switch.cpp ../tools/dysharp_selftest.cpp -o ../../../results/upstream_build/booksim2_dysharp_selftest
+../../../results/upstream_build/booksim2_dysharp_selftest
+BOOKSIM2_DYSHARP_SELFTEST_PASS
+make: Leaving directory '/workspace/MoEComm/third_party/booksim2/src'

@@ -1,0 +1,27 @@
+{
+  "al_ts_or": "PASS",
+  "booksim_route_reduction": "PASS",
+  "gpu_tot_sim_cycle": 3010,
+  "gpu_tot_sim_insn": 3,
+  "hopper_opcode_decode": "PASS",
+  "last_virtual_address": 2415919104,
+  "lsu_runtime_hook": "PASS",
+  "marker": "ACCEL_SIM_NATIVE_DYSHARP_TRACE",
+  "request_flits": 33,
+  "response_flits": 27,
+  "stats": {
+    "DYSHARP_NATIVE_AL_MAPPINGS": 2,
+    "DYSHARP_NATIVE_AL_TLB_HITS": 2,
+    "DYSHARP_NATIVE_AL_TLB_MISSES": 2,
+    "DYSHARP_NATIVE_INSTRUCTIONS": 2,
+    "DYSHARP_NATIVE_LOAD_REDUCES": 1,
+    "DYSHARP_NATIVE_MULTIMEMQ_MAX": 1,
+    "DYSHARP_NATIVE_PERSISTENT_TASKS": 6,
+    "DYSHARP_NATIVE_STORES": 1,
+    "DYSHARP_NATIVE_TARGETS": 4,
+    "DYSHARP_NATIVE_TARGET_FETCHES": 4
+  },
+  "status": "PASS",
+  "trace_parser": "PASS",
+  "warp_metadata": "PASS"
+}

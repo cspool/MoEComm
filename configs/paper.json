@@ -1,0 +1,38 @@
+{
+  "marker": "SIMULATED_MULTI_GPU",
+  "hardware": {
+    "name": "GH200 NVL32-like",
+    "logical_gpus": [4, 8, 16, 32, 64],
+    "nvl32_switches": 9,
+    "nvl64_switches": 18,
+    "nvlink_bidirectional_GBps": 900,
+    "nvlink_per_direction_GBps": 450,
+    "link_latency_ns": 250,
+    "round_trip_ns": 1000,
+    "flit_bytes": 16,
+    "virtual_channels": 16,
+    "request_virtual_channels": 8,
+    "vc_depth_flits": 256,
+    "reduction_buffer_bytes": 65536,
+    "multimem_queue_entries": 32,
+    "al_tlb_entries": 512,
+    "ts_entries": 1024,
+    "or_entries": 1024,
+    "tile_tokens": 128,
+    "h200_fp8_peak_TFLOPS": 3980
+  },
+  "models": {
+    "S": {"hidden": 2048, "moe_hidden": 512, "heads": 32, "sequence": 2048, "experts": 64},
+    "M": {"hidden": 4096, "moe_hidden": 1024, "heads": 64, "sequence": 4096, "experts": 128},
+    "L": {"hidden": 7168, "moe_hidden": 2048, "heads": 128, "sequence": 8192, "experts": 256}
+  },
+  "topk": [8, 16, 32],
+  "training_distribution": {"kind": "normal", "std": 0.032},
+  "inference_distribution": {"kind": "powerlaw", "alpha": 1.5},
+  "primary_calibration": {
+    "configuration": "L-8",
+    "attention": 0.298,
+    "gemm": 0.208,
+    "dispatch_plus_combine": 0.494
+  }
+}

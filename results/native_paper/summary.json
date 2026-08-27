@@ -1,0 +1,11 @@
+{
+  "all_mechanism_checks": true,
+  "backend": "C++ Accel-Sim DySHARP tracker + BookSim2 switch",
+  "binary": "/workspace/MoEComm/results/native_paper/dysharp_paper_native",
+  "main64_rows": 99,
+  "main_rows": 99,
+  "marker": "NATIVE_PAPER_EXPERIMENTS",
+  "sensitivity_rows": 120,
+  "status": "PASS",
+  "timeline_rows": 576
+}

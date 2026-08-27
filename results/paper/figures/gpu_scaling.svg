@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="580" viewBox="0 0 1120 580">
+<rect width="100%" height="100%" fill="white"/>
+<text x="560" y="34" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold">Logical-GPU scaling</text>
+<line x1="90" y1="490.00" x2="1090" y2="490.00" stroke="#ddd"/>
+<text x="83" y="494.00" text-anchor="end" font-family="sans-serif" font-size="13">0.00</text>
+<line x1="90" y1="410.00" x2="1090" y2="410.00" stroke="#ddd"/>
+<text x="83" y="414.00" text-anchor="end" font-family="sans-serif" font-size="13">3.36</text>
+<line x1="90" y1="330.00" x2="1090" y2="330.00" stroke="#ddd"/>
+<text x="83" y="334.00" text-anchor="end" font-family="sans-serif" font-size="13">6.72</text>
+<line x1="90" y1="250.00" x2="1090" y2="250.00" stroke="#ddd"/>
+<text x="83" y="254.00" text-anchor="end" font-family="sans-serif" font-size="13">10.08</text>
+<line x1="90" y1="170.00" x2="1090" y2="170.00" stroke="#ddd"/>
+<text x="83" y="174.00" text-anchor="end" font-family="sans-serif" font-size="13">13.44</text>
+<line x1="90" y1="90.00" x2="1090" y2="90.00" stroke="#ddd"/>
+<text x="83" y="94.00" text-anchor="end" font-family="sans-serif" font-size="13">16.80</text>
+<text x="90.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="13">4</text>
+<text x="156.67" y="512" text-anchor="middle" font-family="sans-serif" font-size="13">8</text>
+<text x="290.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="13">16</text>
+<text x="556.67" y="512" text-anchor="middle" font-family="sans-serif" font-size="13">32</text>
+<text x="1090.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="13">64</text>
+<polyline points="90.00,466.19 156.67,457.86 290.00,437.62 556.67,405.48 1090.00,340.00" fill="none" stroke="#44536a" stroke-width="3" stroke-dasharray=""/>
+<circle cx="90.00" cy="466.19" r="4" fill="#44536a"/>
+<circle cx="156.67" cy="457.86" r="4" fill="#44536a"/>
+<circle cx="290.00" cy="437.62" r="4" fill="#44536a"/>
+<circle cx="556.67" cy="405.48" r="4" fill="#44536a"/>
+<circle cx="1090.00" cy="340.00" r="4" fill="#44536a"/>
+<line x1="90" y1="52" x2="114" y2="52" stroke="#44536a" stroke-width="3" stroke-dasharray=""/>
+<text x="120" y="56" font-family="sans-serif" font-size="12">S/DeepEP</text>
+<polyline points="90.00,461.90 156.67,455.48 290.00,436.43 556.67,399.52 1090.00,323.33" fill="none" stroke="#ec7c30" stroke-width="3" stroke-dasharray=""/>
+<circle cx="90.00" cy="461.90" r="4" fill="#ec7c30"/>
+<circle cx="156.67" cy="455.48" r="4" fill="#ec7c30"/>
+<circle cx="290.00" cy="436.43" r="4" fill="#ec7c30"/>
+<circle cx="556.67" cy="399.52" r="4" fill="#ec7c30"/>
+<circle cx="1090.00" cy="323.33" r="4" fill="#ec7c30"/>
+<line x1="350" y1="52" x2="374" y2="52" stroke="#ec7c30" stroke-width="3" stroke-dasharray=""/>
+<text x="380" y="56" font-family="sans-serif" font-size="12">S/COMET</text>
+<polyline points="90.00,447.14 156.67,434.05 290.00,401.90 556.67,332.86 1090.00,204.29" fill="none" stroke="#3b70bf" stroke-width="3" stroke-dasharray=""/>
+<circle cx="90.00" cy="447.14" r="4" fill="#3b70bf"/>
+<circle cx="156.67" cy="434.05" r="4" fill="#3b70bf"/>
+<circle cx="290.00" cy="401.90" r="4" fill="#3b70bf"/>
+<circle cx="556.67" cy="332.86" r="4" fill="#3b70bf"/>
+<circle cx="1090.00" cy="204.29" r="4" fill="#3b70bf"/>
+<line x1="610" y1="52" x2="634" y2="52" stroke="#3b70bf" stroke-width="3" stroke-dasharray=""/>
+<text x="640" y="56" font-family="sans-serif" font-size="12">S/DySHARP</text>
+<polyline points="90.00,466.19 156.67,456.67 290.00,435.24 556.67,397.14 1090.00,318.57" fill="none" stroke="#44536a" stroke-width="3" stroke-dasharray="6,4"/>
+<circle cx="90.00" cy="466.19" r="4" fill="#44536a"/>
+<circle cx="156.67" cy="456.67" r="4" fill="#44536a"/>
+<circle cx="290.00" cy="435.24" r="4" fill="#44536a"/>
+<circle cx="556.67" cy="397.14" r="4" fill="#44536a"/>
+<circle cx="1090.00" cy="318.57" r="4" fill="#44536a"/>
+<line x1="90" y1="71" x2="114" y2="71" stroke="#44536a" stroke-width="3" stroke-dasharray="6,4"/>
+<text x="120" y="75" font-family="sans-serif" font-size="12">M/DeepEP</text>
+<polyline points="90.00,456.67 156.67,447.14 290.00,423.33 556.67,378.10 1090.00,282.86" fill="none" stroke="#ec7c30" stroke-width="3" stroke-dasharray="6,4"/>
+<circle cx="90.00" cy="456.67" r="4" fill="#ec7c30"/>
+<circle cx="156.67" cy="447.14" r="4" fill="#ec7c30"/>
+<circle cx="290.00" cy="423.33" r="4" fill="#ec7c30"/>
+<circle cx="556.67" cy="378.10" r="4" fill="#ec7c30"/>
+<circle cx="1090.00" cy="282.86" r="4" fill="#ec7c30"/>
+<line x1="350" y1="71" x2="374" y2="71" stroke="#ec7c30" stroke-width="3" stroke-dasharray="6,4"/>
+<text x="380" y="75" font-family="sans-serif" font-size="12">M/COMET</text>
+<polyline points="90.00,447.14 156.67,425.71 290.00,385.24 556.67,306.67 1090.00,132.86" fill="none" stroke="#3b70bf" stroke-width="3" stroke-dasharray="6,4"/>
+<circle cx="90.00" cy="447.14" r="4" fill="#3b70bf"/>
+<circle cx="156.67" cy="425.71" r="4" fill="#3b70bf"/>
+<circle cx="290.00" cy="385.24" r="4" fill="#3b70bf"/>
+<circle cx="556.67" cy="306.67" r="4" fill="#3b70bf"/>
+<circle cx="1090.00" cy="132.86" r="4" fill="#3b70bf"/>
+<line x1="610" y1="71" x2="634" y2="71" stroke="#3b70bf" stroke-width="3" stroke-dasharray="6,4"/>
+<text x="640" y="75" font-family="sans-serif" font-size="12">M/DySHARP</text>
+<text x="590" y="545" text-anchor="middle" font-family="sans-serif" font-size="17">Logical GPUs</text>
+<text transform="translate(23,290) rotate(-90)" text-anchor="middle" font-family="sans-serif" font-size="17">Normalized performance</text>
+<text x="1090" y="568" text-anchor="end" fill="#888" font-family="monospace" font-size="12">SIMULATED_MULTI_GPU</text>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "complete": true,
+  "main_result_rows": 99,
+  "marker": "MOECOMM_COMPLETION_AUDIT",
+  "maximum_error_percent": 9.209055587427466,
+  "maximum_holdout_error_percent": 6.984370331306648,
+  "paper_checks": 229,
+  "requirements": {
+    "all_baselines_and_ablations": true,
+    "all_large_results_marked_simulated": true,
+    "dymultimem_through_native_accelsim_lsu": true,
+    "environment_auto_configured": true,
+    "full_accelsim_trace_execution": true,
+    "full_accelsim_with_dysharp_built": true,
+    "functional_4_and_8_gpu_correct": true,
+    "goal_document_completed": true,
+    "logical_gpu_scale_4_to_64": true,
+    "machine_readable_metrics_and_figures": true,
+    "main_holdout_gate_10_percent": true,
+    "native_source_level_paper_experiments": true,
+    "open_source_forks_and_joint_bridge": true,
+    "paper_numerical_gate_10_percent": true,
+    "physical_4090_single_gpu_only": true,
+    "source_level_code_path_audit": true,
+    "unified_timelines_exported": true
+  },
+  "svg_count": 10
+}

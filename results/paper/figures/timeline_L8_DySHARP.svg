@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480">
+<rect width="100%" height="100%" fill="white"/>
+<text x="640" y="32" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="bold">L-8 token-centric unified timeline</text>
+<text x="110" y="123.25" text-anchor="end" font-family="sans-serif" font-size="16">Dispatch</text>
+<line x1="120" y1="158.75" x2="1250" y2="158.75" stroke="#eee"/>
+<text x="110" y="212.00" text-anchor="end" font-family="sans-serif" font-size="16">GEMM-1</text>
+<line x1="120" y1="247.50" x2="1250" y2="247.50" stroke="#eee"/>
+<text x="110" y="300.75" text-anchor="end" font-family="sans-serif" font-size="16">GEMM-2</text>
+<line x1="120" y1="336.25" x2="1250" y2="336.25" stroke="#eee"/>
+<text x="110" y="389.50" text-anchor="end" font-family="sans-serif" font-size="16">Combine</text>
+<line x1="120" y1="425.00" x2="1250" y2="425.00" stroke="#eee"/>
+<rect x="120.00" y="82.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 0: 0.000–73.901 us</title></rect>
+<rect x="180.58" y="170.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 0: 73.901–135.016 us</title></rect>
+<rect x="180.58" y="92.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 1: 73.901–147.802 us</title></rect>
+<rect x="230.67" y="259.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 0: 135.016–196.132 us</title></rect>
+<rect x="241.15" y="180.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 1: 147.802–208.917 us</title></rect>
+<rect x="241.15" y="102.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 2: 147.802–221.703 us</title></rect>
+<rect x="280.77" y="348.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 0: 196.132–270.032 us</title></rect>
+<rect x="291.25" y="269.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 1: 208.917–270.032 us</title></rect>
+<rect x="301.73" y="190.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 2: 221.703–282.818 us</title></rect>
+<rect x="301.73" y="112.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 3: 221.703–295.603 us</title></rect>
+<rect x="341.35" y="358.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 1: 270.032–343.933 us</title></rect>
+<rect x="351.83" y="279.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 2: 282.818–343.933 us</title></rect>
+<rect x="362.31" y="200.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 3: 295.603–356.719 us</title></rect>
+<rect x="362.31" y="82.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 4: 295.603–369.504 us</title></rect>
+<rect x="401.92" y="368.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 2: 343.933–417.834 us</title></rect>
+<rect x="412.40" y="289.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 3: 356.719–417.834 us</title></rect>
+<rect x="422.88" y="170.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 4: 369.504–430.620 us</title></rect>
+<rect x="422.88" y="92.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 5: 369.504–443.405 us</title></rect>
+<rect x="462.50" y="378.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 3: 417.834–491.735 us</title></rect>
+<rect x="472.98" y="259.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 4: 430.620–491.735 us</title></rect>
+<rect x="483.46" y="180.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 5: 443.405–504.520 us</title></rect>
+<rect x="483.46" y="102.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 6: 443.405–517.306 us</title></rect>
+<rect x="523.08" y="348.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 4: 491.735–565.636 us</title></rect>
+<rect x="533.56" y="269.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 5: 504.520–565.636 us</title></rect>
+<rect x="544.04" y="190.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 6: 517.306–578.421 us</title></rect>
+<rect x="544.04" y="112.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 7: 517.306–591.207 us</title></rect>
+<rect x="583.65" y="358.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 5: 565.636–639.537 us</title></rect>
+<rect x="594.13" y="279.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 6: 578.421–639.537 us</title></rect>
+<rect x="604.61" y="200.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 7: 591.207–652.322 us</title></rect>
+<rect x="604.61" y="82.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 8: 591.207–665.108 us</title></rect>
+<rect x="644.23" y="368.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 6: 639.537–713.438 us</title></rect>
+<rect x="654.71" y="289.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 7: 652.322–713.438 us</title></rect>
+<rect x="665.19" y="170.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 8: 665.108–726.223 us</title></rect>
+<rect x="665.19" y="92.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 9: 665.108–739.008 us</title></rect>
+<rect x="704.81" y="378.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 7: 713.438–787.338 us</title></rect>
+<rect x="715.29" y="259.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 8: 726.223–787.338 us</title></rect>
+<rect x="725.77" y="180.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 9: 739.008–800.124 us</title></rect>
+<rect x="725.77" y="102.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 10: 739.008–812.909 us</title></rect>
+<rect x="765.39" y="348.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 8: 787.338–861.239 us</title></rect>
+<rect x="775.87" y="269.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 9: 800.124–861.239 us</title></rect>
+<rect x="786.35" y="190.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 10: 812.909–874.025 us</title></rect>
+<rect x="786.35" y="112.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 11: 812.909–886.810 us</title></rect>
+<rect x="825.96" y="358.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 9: 861.239–935.140 us</title></rect>
+<rect x="836.44" y="279.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 10: 874.025–935.140 us</title></rect>
+<rect x="846.92" y="200.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 11: 886.810–947.925 us</title></rect>
+<rect x="846.92" y="82.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 12: 886.810–960.711 us</title></rect>
+<rect x="886.54" y="368.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 10: 935.140–1009.041 us</title></rect>
+<rect x="897.02" y="289.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 11: 947.925–1009.041 us</title></rect>
+<rect x="907.50" y="170.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 12: 960.711–1021.826 us</title></rect>
+<rect x="907.50" y="92.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 13: 960.711–1034.612 us</title></rect>
+<rect x="947.12" y="378.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 11: 1009.041–1082.942 us</title></rect>
+<rect x="957.60" y="259.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 12: 1021.826–1082.942 us</title></rect>
+<rect x="968.08" y="180.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 13: 1034.612–1095.727 us</title></rect>
+<rect x="968.08" y="102.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 14: 1034.612–1108.513 us</title></rect>
+<rect x="1007.69" y="348.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 12: 1082.942–1156.843 us</title></rect>
+<rect x="1018.17" y="269.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 13: 1095.727–1156.843 us</title></rect>
+<rect x="1028.65" y="190.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 14: 1108.513–1169.628 us</title></rect>
+<rect x="1028.65" y="112.00" width="60.58" height="8" rx="2" fill="#ed7d31"><title>tile 15: 1108.513–1182.413 us</title></rect>
+<rect x="1068.27" y="358.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 13: 1156.843–1230.743 us</title></rect>
+<rect x="1078.75" y="279.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 14: 1169.628–1230.743 us</title></rect>
+<rect x="1089.23" y="200.75" width="50.10" height="8" rx="2" fill="#f4cf65"><title>tile 15: 1182.413–1243.529 us</title></rect>
+<rect x="1128.85" y="368.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 14: 1230.743–1304.644 us</title></rect>
+<rect x="1139.33" y="289.50" width="50.10" height="8" rx="2" fill="#e0b33f"><title>tile 15: 1243.529–1304.644 us</title></rect>
+<rect x="1189.42" y="378.25" width="60.58" height="8" rx="2" fill="#5b9bd5"><title>tile 15: 1304.644–1378.545 us</title></rect>
+<text x="685" y="456" text-anchor="middle" font-family="sans-serif" font-size="16">Time (us), makespan 1378.545</text>
+<text x="1250" y="472" text-anchor="end" fill="#888" font-family="monospace" font-size="12">SIMULATED_MULTI_GPU</text>
+</svg>

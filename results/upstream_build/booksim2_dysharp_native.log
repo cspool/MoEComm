@@ -1,0 +1,36 @@
+BEGIN Configuration File: /workspace/MoEComm/third_party/booksim2/runfiles/dysharp_native
+num_vcs = 16;
+vc_buf_size = 256;
+wait_for_tail_credit = 1;
+vc_allocator = islip;
+sw_allocator = islip;
+alloc_iters = 2;
+credit_delay = 2;
+routing_delay = 0;
+vc_alloc_delay = 1;
+sw_alloc_delay = 1;
+st_final_delay = 1;
+input_speedup = 1;
+output_speedup = 1;
+internal_speedup = 1.0;
+sim_type = latency;
+warmup_periods = 0;
+sample_period = 100;
+sim_count = 1;
+topology = mesh;
+k = 4;
+n = 2;
+routing_function = dor;
+packet_size = 1;
+use_read_write = 0;
+traffic = uniform;
+injection_rate = 0.0;
+dysharp_native_test = 1;
+
+END Configuration File: /workspace/MoEComm/third_party/booksim2/runfiles/dysharp_native
+BOOKSIM_DYSHARP_NATIVE_PACKETS = 4
+BOOKSIM_DYSHARP_NATIVE_FLITS = 40
+BOOKSIM_DYSHARP_NATIVE_CYCLES = 34
+BOOKSIM_DYSHARP_NATIVE_REDUCTIONS = 1
+BOOKSIM_DYSHARP_NATIVE_STATUS = PASS
+Total run time 0.000386953

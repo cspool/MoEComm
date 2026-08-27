@@ -1,0 +1,161 @@
+{
+  "paper": {
+    "title": "Accelerating MoE with Dynamic In-Switch Computing on Multi-GPUs",
+    "system": "DySHARP",
+    "arxiv": "2605.05607v1",
+    "url": "https://arxiv.org/abs/2605.05607",
+    "source_date": "2026-05-07",
+    "digitization": "Values not printed in prose were digitized from the original arXiv source PNGs; uncertainty is approximately +/-0.02 for speedup bars."
+  },
+  "main_moe_speedup_over_deepep": {
+    "S-8": 1.84,
+    "S-16": 2.04,
+    "S-32": 2.11,
+    "M-8": 2.00,
+    "M-16": 2.25,
+    "M-32": 2.49,
+    "L-8": 2.37,
+    "L-16": 2.68,
+    "L-32": 2.77
+  },
+  "main_end_to_end_speedup_over_deepep": {
+    "S-8": 1.67,
+    "S-16": 1.90,
+    "S-32": 2.00,
+    "M-8": 1.66,
+    "M-16": 1.95,
+    "M-32": 2.23,
+    "L-8": 1.69,
+    "L-16": 2.05,
+    "L-32": 2.31
+  },
+  "moe_summary": {
+    "DeepEP": {"geomean": 2.26, "maximum": 2.77},
+    "NVLS": {"geomean": 4.25, "maximum": 6.93},
+    "FasterMoE": {"geomean": 2.14, "maximum": 2.48},
+    "Tutel": {"geomean": 1.96, "maximum": 2.32},
+    "CCFuser": {"geomean": 1.84, "maximum": 2.01},
+    "COMET": {"geomean": 1.78, "maximum": 1.94}
+  },
+  "end_to_end_summary": {
+    "DeepEP": {"geomean": 1.93, "maximum": 2.31},
+    "NVLS": {"geomean": 3.38, "maximum": 5.12},
+    "FasterMoE": {"geomean": 1.84, "maximum": 2.11},
+    "Tutel": {"geomean": 1.72, "maximum": 1.98},
+    "CCFuser": {"geomean": 1.63, "maximum": 1.85},
+    "COMET": {"geomean": 1.59, "maximum": 1.79},
+    "DualPipe": {"geomean": 1.66, "maximum": 1.88}
+  },
+  "large_8_normalized_breakdown": {
+    "attention": 0.298,
+    "deepep_gemm": 0.208,
+    "deepep_communication": 0.494,
+    "deepep_moe": 0.702,
+    "comet_moe": 0.540,
+    "dysharp_basic_moe": 0.670,
+    "dysharp_comet_moe": 0.475,
+    "fusion_only_moe": 0.512,
+    "dysharp_moe": 0.298
+  },
+  "traffic_ratio_to_deepep": {
+    "S-8-NVLS": 3.82,
+    "M-8-NVLS": 3.92,
+    "L-8-NVLS": 3.97,
+    "S-8-DySHARP": 0.57,
+    "S-16-DySHARP": 0.54,
+    "S-32-DySHARP": 0.50,
+    "M-8-DySHARP": 0.58,
+    "M-16-DySHARP": 0.54,
+    "M-32-DySHARP": 0.51,
+    "L-8-DySHARP": 0.58,
+    "L-16-DySHARP": 0.54,
+    "L-32-DySHARP": 0.52
+  },
+  "packet_payload_efficiency": {
+    "16": {"dynamic": 0.31, "explicit": 0.22},
+    "32": {"dynamic": 0.48, "explicit": 0.34},
+    "48": {"dynamic": 0.58, "explicit": 0.44},
+    "64": {"dynamic": 0.64, "explicit": 0.52},
+    "80": {"dynamic": 0.69, "explicit": 0.57},
+    "96": {"dynamic": 0.73, "explicit": 0.62},
+    "112": {"dynamic": 0.76, "explicit": 0.65},
+    "128": {"dynamic": 0.78, "explicit": 0.68}
+  },
+  "sequence_normalized_runtime": {
+    "S": {
+      "DeepEP": [1.00, 2.00, 4.00, 8.00, 16.00],
+      "COMET": [0.92, 1.95, 3.60, 7.18, 14.34],
+      "DySHARP": [0.60, 1.06, 2.03, 4.17, 8.13]
+    },
+    "M": {
+      "DeepEP": [1.00, 2.00, 4.00, 8.00, 15.80],
+      "COMET": [0.90, 1.80, 3.40, 6.40, 12.80],
+      "DySHARP": [0.55, 1.05, 2.00, 4.00, 7.60]
+    },
+    "x": [1024, 2048, 4096, 8192, 16384]
+  },
+  "training_std_normalized_runtime": {
+    "S": {
+      "DeepEP": [1.00, 1.10, 1.20, 1.30, 1.40],
+      "COMET": [0.88, 0.97, 1.06, 1.15, 1.24],
+      "DySHARP": [0.55, 0.59, 0.63, 0.68, 0.73]
+    },
+    "M": {
+      "DeepEP": [1.00, 1.06, 1.11, 1.16, 1.22],
+      "COMET": [0.82, 0.85, 0.90, 0.94, 0.98],
+      "DySHARP": [0.50, 0.52, 0.54, 0.56, 0.58]
+    },
+    "x": [0.01, 0.02, 0.03, 0.04, 0.05]
+  },
+  "inference_powerlaw_normalized_runtime": {
+    "S": {
+      "DeepEP": [1.02, 1.77, 2.25, 2.39, 2.43],
+      "COMET": [0.79, 1.37, 1.70, 1.72, 1.72],
+      "DySHARP": [0.44, 0.75, 0.90, 0.93, 0.93]
+    },
+    "M": {
+      "DeepEP": [1.03, 1.76, 2.01, 2.04, 2.05],
+      "COMET": [0.88, 1.56, 1.78, 1.82, 1.82],
+      "DySHARP": [0.49, 0.85, 0.98, 0.98, 0.98]
+    },
+    "x": [0.5, 1.0, 1.5, 2.0, 2.5]
+  },
+  "gpu_normalized_performance": {
+    "S": {
+      "DeepEP": [1.00, 1.35, 2.20, 3.55, 6.30],
+      "COMET": [1.18, 1.45, 2.25, 3.80, 7.00],
+      "DySHARP": [1.80, 2.35, 3.70, 6.60, 12.00]
+    },
+    "M": {
+      "DeepEP": [1.00, 1.40, 2.30, 3.90, 7.20],
+      "COMET": [1.40, 1.80, 2.80, 4.70, 8.70],
+      "DySHARP": [1.80, 2.70, 4.40, 7.70, 15.00]
+    },
+    "x": [4, 8, 16, 32, 64]
+  },
+  "bandwidth_utilization": {
+    "S": {
+      "DySHARP-Basic": [0.54, 0.52, 0.50],
+      "DySHARP-COMET": [0.60, 0.59, 0.58],
+      "DySHARP": [0.89, 0.93, 0.92]
+    },
+    "M": {
+      "DySHARP-Basic": [0.50, 0.47, 0.44],
+      "DySHARP-COMET": [0.62, 0.60, 0.58],
+      "DySHARP": [0.89, 0.93, 0.96]
+    },
+    "L": {
+      "DySHARP-Basic": [0.42, 0.39, 0.35],
+      "DySHARP-COMET": [0.63, 0.60, 0.58],
+      "DySHARP": [0.90, 0.93, 0.88]
+    },
+    "topk": [8, 16, 32]
+  },
+  "qualitative_gates": {
+    "average_dynamic_communication_capacity_min": 0.90,
+    "traffic_reduction_near_half_min": 0.40,
+    "al_tlb_sweet_spot_entries": 512,
+    "reduction_buffer_sweet_spot_bytes": 65536,
+    "fusion_tile_tokens": 128
+  }
+}

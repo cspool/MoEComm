@@ -1,0 +1,24 @@
+{
+  "accel_sim": {
+    "repository": "https://github.com/accel-sim/accel-sim-framework.git",
+    "commit": "d930ad6d02c09bb56867132583735aba0389cff4",
+    "role": "H200 trace/config and GPU execution-model reference"
+  },
+  "booksim2": {
+    "repository": "https://github.com/booksim/booksim2.git",
+    "commit": "28f43299f1706a3160ffac721ca461d74eb6e618",
+    "role": "flit, virtual-channel, buffer, route, and traffic-manager reference"
+  },
+  "gpgpu_sim": {
+    "repository": "https://github.com/accel-sim/gpgpu-sim_distribution.git",
+    "commit": "213ab6630e4e33375f064c8be4cad0382d923582",
+    "role": "Accel-Sim 2.0 GPU performance model"
+  },
+  "pybind11": {
+    "repository": "https://github.com/pybind/pybind11.git",
+    "tag": "v2.10.4",
+    "role": "Python bindings compatible with the base interpreter"
+  },
+  "resolved_utc": "2026-08-27",
+  "note": "The executable MoEComm surrogate is dependency-free; these pinned trees are optional audit references, not hidden runtime dependencies."
+}

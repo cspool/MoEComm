@@ -1,0 +1,18 @@
+{
+  "marker": "SOURCE_LEVEL_DYSHARP_AUDIT",
+  "pass": true,
+  "requirements": {
+    "accelsim_links_booksim_source": true,
+    "booksim_native_flit": true,
+    "booksim_native_traffic": true,
+    "exported_results_are_native": true,
+    "hopper_opcode": true,
+    "multimemq_al_tracker_scheduler": true,
+    "native_accelsim_trace_pass": true,
+    "native_booksim_flow_pass": true,
+    "native_lsu_hook": true,
+    "native_paper_backend_pass": true,
+    "trace_parser_fields": true,
+    "warp_metadata": true
+  }
+}

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="580" viewBox="0 0 1120 580">
+<rect width="100%" height="100%" fill="white"/>
+<text x="560" y="34" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold">Inference power-law sensitivity</text>
+<line x1="90" y1="490.00" x2="1090" y2="490.00" stroke="#ddd"/>
+<text x="83" y="494.00" text-anchor="end" font-family="sans-serif" font-size="13">0.00</text>
+<line x1="90" y1="410.00" x2="1090" y2="410.00" stroke="#ddd"/>
+<text x="83" y="414.00" text-anchor="end" font-family="sans-serif" font-size="13">0.56</text>
+<line x1="90" y1="330.00" x2="1090" y2="330.00" stroke="#ddd"/>
+<text x="83" y="334.00" text-anchor="end" font-family="sans-serif" font-size="13">1.11</text>
+<line x1="90" y1="250.00" x2="1090" y2="250.00" stroke="#ddd"/>
+<text x="83" y="254.00" text-anchor="end" font-family="sans-serif" font-size="13">1.67</text>
+<line x1="90" y1="170.00" x2="1090" y2="170.00" stroke="#ddd"/>
+<text x="83" y="174.00" text-anchor="end" font-family="sans-serif" font-size="13">2.22</text>
+<line x1="90" y1="90.00" x2="1090" y2="90.00" stroke="#ddd"/>
+<text x="83" y="94.00" text-anchor="end" font-family="sans-serif" font-size="13">2.78</text>
+<text x="90.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="13">0.5</text>
+<text x="340.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="13">1</text>
+<text x="590.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="13">1.5</text>
+<text x="840.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="13">2</text>
+<text x="1090.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="13">2.5</text>
+<polyline points="90.00,345.90 340.00,215.92 590.00,163.08 840.00,141.59 1090.00,132.86" fill="none" stroke="#44536a" stroke-width="3" stroke-dasharray=""/>
+<circle cx="90.00" cy="345.90" r="4" fill="#44536a"/>
+<circle cx="340.00" cy="215.92" r="4" fill="#44536a"/>
+<circle cx="590.00" cy="163.08" r="4" fill="#44536a"/>
+<circle cx="840.00" cy="141.59" r="4" fill="#44536a"/>
+<circle cx="1090.00" cy="132.86" r="4" fill="#44536a"/>
+<line x1="90" y1="52" x2="114" y2="52" stroke="#44536a" stroke-width="3" stroke-dasharray=""/>
+<text x="120" y="56" font-family="sans-serif" font-size="12">S/DeepEP</text>
+<polyline points="90.00,374.64 340.00,286.19 590.00,250.22 840.00,235.60 1090.00,229.66" fill="none" stroke="#ec7c30" stroke-width="3" stroke-dasharray=""/>
+<circle cx="90.00" cy="374.64" r="4" fill="#ec7c30"/>
+<circle cx="340.00" cy="286.19" r="4" fill="#ec7c30"/>
+<circle cx="590.00" cy="250.22" r="4" fill="#ec7c30"/>
+<circle cx="840.00" cy="235.60" r="4" fill="#ec7c30"/>
+<circle cx="1090.00" cy="229.66" r="4" fill="#ec7c30"/>
+<line x1="350" y1="52" x2="374" y2="52" stroke="#ec7c30" stroke-width="3" stroke-dasharray=""/>
+<text x="380" y="56" font-family="sans-serif" font-size="12">S/COMET</text>
+<polyline points="90.00,424.52 340.00,378.45 590.00,359.72 840.00,352.10 1090.00,349.01" fill="none" stroke="#3b70bf" stroke-width="3" stroke-dasharray=""/>
+<circle cx="90.00" cy="424.52" r="4" fill="#3b70bf"/>
+<circle cx="340.00" cy="378.45" r="4" fill="#3b70bf"/>
+<circle cx="590.00" cy="359.72" r="4" fill="#3b70bf"/>
+<circle cx="840.00" cy="352.10" r="4" fill="#3b70bf"/>
+<circle cx="1090.00" cy="349.01" r="4" fill="#3b70bf"/>
+<line x1="610" y1="52" x2="634" y2="52" stroke="#3b70bf" stroke-width="3" stroke-dasharray=""/>
+<text x="640" y="56" font-family="sans-serif" font-size="12">S/DySHARP</text>
+<polyline points="90.00,345.90 340.00,241.58 590.00,199.16 840.00,181.92 1090.00,174.91" fill="none" stroke="#44536a" stroke-width="3" stroke-dasharray="6,4"/>
+<circle cx="90.00" cy="345.90" r="4" fill="#44536a"/>
+<circle cx="340.00" cy="241.58" r="4" fill="#44536a"/>
+<circle cx="590.00" cy="199.16" r="4" fill="#44536a"/>
+<circle cx="840.00" cy="181.92" r="4" fill="#44536a"/>
+<circle cx="1090.00" cy="174.91" r="4" fill="#44536a"/>
+<line x1="90" y1="71" x2="114" y2="71" stroke="#44536a" stroke-width="3" stroke-dasharray="6,4"/>
+<text x="120" y="75" font-family="sans-serif" font-size="12">M/DeepEP</text>
+<polyline points="90.00,360.20 340.00,280.32 590.00,247.85 840.00,234.64 1090.00,229.28" fill="none" stroke="#ec7c30" stroke-width="3" stroke-dasharray="6,4"/>
+<circle cx="90.00" cy="360.20" r="4" fill="#ec7c30"/>
+<circle cx="340.00" cy="280.32" r="4" fill="#ec7c30"/>
+<circle cx="590.00" cy="247.85" r="4" fill="#ec7c30"/>
+<circle cx="840.00" cy="234.64" r="4" fill="#ec7c30"/>
+<circle cx="1090.00" cy="229.28" r="4" fill="#ec7c30"/>
+<line x1="350" y1="71" x2="374" y2="71" stroke="#ec7c30" stroke-width="3" stroke-dasharray="6,4"/>
+<text x="380" y="75" font-family="sans-serif" font-size="12">M/COMET</text>
+<polyline points="90.00,419.09 340.00,373.90 590.00,355.54 840.00,348.07 1090.00,345.03" fill="none" stroke="#3b70bf" stroke-width="3" stroke-dasharray="6,4"/>
+<circle cx="90.00" cy="419.09" r="4" fill="#3b70bf"/>
+<circle cx="340.00" cy="373.90" r="4" fill="#3b70bf"/>
+<circle cx="590.00" cy="355.54" r="4" fill="#3b70bf"/>
+<circle cx="840.00" cy="348.07" r="4" fill="#3b70bf"/>
+<circle cx="1090.00" cy="345.03" r="4" fill="#3b70bf"/>
+<line x1="610" y1="71" x2="634" y2="71" stroke="#3b70bf" stroke-width="3" stroke-dasharray="6,4"/>
+<text x="640" y="75" font-family="sans-serif" font-size="12">M/DySHARP</text>
+<text x="590" y="545" text-anchor="middle" font-family="sans-serif" font-size="17">Power-law alpha</text>
+<text transform="translate(23,290) rotate(-90)" text-anchor="middle" font-family="sans-serif" font-size="17">Normalized runtime</text>
+<text x="1090" y="568" text-anchor="end" fill="#888" font-family="monospace" font-size="12">SIMULATED_MULTI_GPU</text>
+</svg>

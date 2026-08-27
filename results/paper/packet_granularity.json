@@ -1,0 +1,58 @@
+[
+  {
+    "dynamic_payload_efficiency": 0.3076923076923077,
+    "explicit_payload_efficiency": 0.21052631578947367,
+    "marker": "SIMULATED_MULTI_GPU",
+    "packet_bytes": 16,
+    "target_count": 8
+  },
+  {
+    "dynamic_payload_efficiency": 0.47058823529411764,
+    "explicit_payload_efficiency": 0.34782608695652173,
+    "marker": "SIMULATED_MULTI_GPU",
+    "packet_bytes": 32,
+    "target_count": 8
+  },
+  {
+    "dynamic_payload_efficiency": 0.5714285714285714,
+    "explicit_payload_efficiency": 0.4444444444444444,
+    "marker": "SIMULATED_MULTI_GPU",
+    "packet_bytes": 48,
+    "target_count": 8
+  },
+  {
+    "dynamic_payload_efficiency": 0.64,
+    "explicit_payload_efficiency": 0.5161290322580645,
+    "marker": "SIMULATED_MULTI_GPU",
+    "packet_bytes": 64,
+    "target_count": 8
+  },
+  {
+    "dynamic_payload_efficiency": 0.6896551724137931,
+    "explicit_payload_efficiency": 0.5714285714285714,
+    "marker": "SIMULATED_MULTI_GPU",
+    "packet_bytes": 80,
+    "target_count": 8
+  },
+  {
+    "dynamic_payload_efficiency": 0.7272727272727273,
+    "explicit_payload_efficiency": 0.6153846153846154,
+    "marker": "SIMULATED_MULTI_GPU",
+    "packet_bytes": 96,
+    "target_count": 8
+  },
+  {
+    "dynamic_payload_efficiency": 0.7567567567567568,
+    "explicit_payload_efficiency": 0.6511627906976745,
+    "marker": "SIMULATED_MULTI_GPU",
+    "packet_bytes": 112,
+    "target_count": 8
+  },
+  {
+    "dynamic_payload_efficiency": 0.7804878048780488,
+    "explicit_payload_efficiency": 0.6808510638297872,
+    "marker": "SIMULATED_MULTI_GPU",
+    "packet_bytes": 128,
+    "target_count": 8
+  }
+]

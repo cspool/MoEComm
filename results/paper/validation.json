@@ -1,0 +1,2074 @@
+{
+  "calibration_note": "L-8 breakdown and digitized sensitivity plots are calibration; main S/M/L x top-k bars and prose summaries are holdout checks.",
+  "check_count": 229,
+  "checks": [
+    {
+      "actual": 1.7604874771400008,
+      "category": "holdout/main_moe",
+      "name": "S-8",
+      "pass": true,
+      "relative_error": 0.04321332764130398,
+      "target": 1.84,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.003346543247699,
+      "category": "holdout/main_moe",
+      "name": "S-16",
+      "pass": true,
+      "relative_error": 0.01796738076093193,
+      "target": 2.04,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.151764380560486,
+      "category": "holdout/main_moe",
+      "name": "S-32",
+      "pass": true,
+      "relative_error": 0.019793545289329823,
+      "target": 2.11,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.9710281993740004,
+      "category": "holdout/main_moe",
+      "name": "M-8",
+      "pass": true,
+      "relative_error": 0.014485900312999789,
+      "target": 2.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.2003787244851973,
+      "category": "holdout/main_moe",
+      "name": "M-16",
+      "pass": true,
+      "relative_error": 0.022053900228801184,
+      "target": 2.25,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.3363060058482765,
+      "category": "holdout/main_moe",
+      "name": "M-32",
+      "pass": true,
+      "relative_error": 0.061724495643262524,
+      "target": 2.49,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.3673667614509886,
+      "category": "holdout/main_moe",
+      "name": "L-8",
+      "pass": true,
+      "relative_error": 0.0011110711177263885,
+      "target": 2.37,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.5909690531443292,
+      "category": "holdout/main_moe",
+      "name": "L-16",
+      "pass": true,
+      "relative_error": 0.03322050255808617,
+      "target": 2.68,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.719395070543601,
+      "category": "holdout/main_moe",
+      "name": "L-32",
+      "pass": true,
+      "relative_error": 0.018268927601588023,
+      "target": 2.77,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.6132008229431927,
+      "category": "holdout/main_e2e",
+      "name": "S-8",
+      "pass": true,
+      "relative_error": 0.034011483267549256,
+      "target": 1.67,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.8827117166936997,
+      "category": "holdout/main_e2e",
+      "name": "S-16",
+      "pass": true,
+      "relative_error": 0.009099096477000088,
+      "target": 1.9,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.073011436000769,
+      "category": "holdout/main_e2e",
+      "name": "S-32",
+      "pass": true,
+      "relative_error": 0.03650571800038449,
+      "target": 2.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.6512282585655742,
+      "category": "holdout/main_e2e",
+      "name": "M-8",
+      "pass": true,
+      "relative_error": 0.005284181587003445,
+      "target": 1.66,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.942133550162248,
+      "category": "holdout/main_e2e",
+      "name": "M-16",
+      "pass": true,
+      "relative_error": 0.004034076839872751,
+      "target": 1.95,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.1665499155132526,
+      "category": "holdout/main_e2e",
+      "name": "M-32",
+      "pass": true,
+      "relative_error": 0.02845295268464008,
+      "target": 2.23,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.6820172303732521,
+      "category": "holdout/main_e2e",
+      "name": "L-8",
+      "pass": true,
+      "relative_error": 0.004723532323519421,
+      "target": 1.69,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.026498092627005,
+      "category": "holdout/main_e2e",
+      "name": "L-16",
+      "pass": true,
+      "relative_error": 0.01146434505999754,
+      "target": 2.05,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.3343350454402154,
+      "category": "holdout/main_e2e",
+      "name": "L-32",
+      "pass": true,
+      "relative_error": 0.010534651705720936,
+      "target": 2.31,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.2148527998319016,
+      "category": "holdout/moe_summary",
+      "name": "DeepEP/geomean",
+      "pass": true,
+      "relative_error": 0.019976637242521304,
+      "target": 2.26,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.719395070543601,
+      "category": "holdout/moe_summary",
+      "name": "DeepEP/maximum",
+      "pass": true,
+      "relative_error": 0.018268927601588023,
+      "target": 2.77,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 4.195805367836338,
+      "category": "holdout/moe_summary",
+      "name": "NVLS/geomean",
+      "pass": true,
+      "relative_error": 0.012751678156155698,
+      "target": 4.25,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 7.138098628021914,
+      "category": "holdout/moe_summary",
+      "name": "NVLS/maximum",
+      "pass": true,
+      "relative_error": 0.030028662052224264,
+      "target": 6.93,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.103732551993937,
+      "category": "holdout/moe_summary",
+      "name": "FasterMoE/geomean",
+      "pass": true,
+      "relative_error": 0.016947405610309794,
+      "target": 2.14,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.4787281938688377,
+      "category": "holdout/moe_summary",
+      "name": "FasterMoE/maximum",
+      "pass": true,
+      "relative_error": 0.0005128250528880201,
+      "target": 2.48,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.9542343784025737,
+      "category": "holdout/moe_summary",
+      "name": "Tutel/geomean",
+      "pass": true,
+      "relative_error": 0.0029416436721562337,
+      "target": 1.96,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.196734985499216,
+      "category": "holdout/moe_summary",
+      "name": "Tutel/maximum",
+      "pass": true,
+      "relative_error": 0.05313147176757916,
+      "target": 2.32,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.8893100901937367,
+      "category": "holdout/moe_summary",
+      "name": "CCFuser/geomean",
+      "pass": true,
+      "relative_error": 0.026798962061813404,
+      "target": 1.84,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.0758807533408072,
+      "category": "holdout/moe_summary",
+      "name": "CCFuser/maximum",
+      "pass": true,
+      "relative_error": 0.032776494199406696,
+      "target": 2.01,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.8456980374097567,
+      "category": "holdout/moe_summary",
+      "name": "COMET/geomean",
+      "pass": true,
+      "relative_error": 0.03690900978076217,
+      "target": 1.78,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.995311265235201,
+      "category": "holdout/moe_summary",
+      "name": "COMET/maximum",
+      "pass": true,
+      "relative_error": 0.02851096146144383,
+      "target": 1.94,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.9160535043685252,
+      "category": "holdout/e2e_summary",
+      "name": "DeepEP/geomean",
+      "pass": true,
+      "relative_error": 0.007226163539624231,
+      "target": 1.93,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.3343350454402154,
+      "category": "holdout/e2e_summary",
+      "name": "DeepEP/maximum",
+      "pass": true,
+      "relative_error": 0.010534651705720936,
+      "target": 2.31,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 3.3794429444083356,
+      "category": "holdout/e2e_summary",
+      "name": "NVLS/geomean",
+      "pass": true,
+      "relative_error": 0.0001648093466462431,
+      "target": 3.38,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 5.291097767891135,
+      "category": "holdout/e2e_summary",
+      "name": "NVLS/maximum",
+      "pass": true,
+      "relative_error": 0.03341753279123734,
+      "target": 5.12,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.8350180831534793,
+      "category": "holdout/e2e_summary",
+      "name": "FasterMoE/geomean",
+      "pass": true,
+      "relative_error": 0.0027075635035439284,
+      "target": 1.84,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.1475657256222593,
+      "category": "holdout/e2e_summary",
+      "name": "FasterMoE/maximum",
+      "pass": true,
+      "relative_error": 0.017803661432350456,
+      "target": 2.11,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.725734764429185,
+      "category": "holdout/e2e_summary",
+      "name": "Tutel/geomean",
+      "pass": true,
+      "relative_error": 0.0033341653658052143,
+      "target": 1.72,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.9627457005146283,
+      "category": "holdout/e2e_summary",
+      "name": "Tutel/maximum",
+      "pass": true,
+      "relative_error": 0.008714292669379654,
+      "target": 1.98,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.6784800379702403,
+      "category": "holdout/e2e_summary",
+      "name": "CCFuser/geomean",
+      "pass": true,
+      "relative_error": 0.02974235458296955,
+      "target": 1.63,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.9341104175640849,
+      "category": "holdout/e2e_summary",
+      "name": "CCFuser/maximum",
+      "pass": true,
+      "relative_error": 0.04546509057518096,
+      "target": 1.85,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.6468190242833316,
+      "category": "holdout/e2e_summary",
+      "name": "COMET/geomean",
+      "pass": true,
+      "relative_error": 0.035735235398321706,
+      "target": 1.59,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.915020228930389,
+      "category": "holdout/e2e_summary",
+      "name": "COMET/maximum",
+      "pass": true,
+      "relative_error": 0.06984370331306648,
+      "target": 1.79,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.6358037833268775,
+      "category": "holdout/e2e_summary",
+      "name": "DualPipe/geomean",
+      "pass": true,
+      "relative_error": 0.014576034140435205,
+      "target": 1.66,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.9011997382975083,
+      "category": "holdout/e2e_summary",
+      "name": "DualPipe/maximum",
+      "pass": true,
+      "relative_error": 0.01127645654122789,
+      "target": 1.88,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.29798654921826445,
+      "category": "calibration/L8_breakdown",
+      "name": "attention",
+      "pass": true,
+      "relative_error": 4.513685146152886e-05,
+      "target": 0.298,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.20799061153489598,
+      "category": "calibration/L8_breakdown",
+      "name": "deepep_gemm",
+      "pass": true,
+      "relative_error": 4.513685146158618e-05,
+      "target": 0.208,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.49402283924683954,
+      "category": "calibration/L8_breakdown",
+      "name": "deepep_communication",
+      "pass": true,
+      "relative_error": 4.6233293197460576e-05,
+      "target": 0.494,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.7020134507817356,
+      "category": "calibration/L8_breakdown",
+      "name": "deepep_moe",
+      "pass": true,
+      "relative_error": 1.916065774308636e-05,
+      "target": 0.702,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5158974462712631,
+      "category": "calibration/L8_breakdown",
+      "name": "comet_moe",
+      "pass": true,
+      "relative_error": 0.04463435875692024,
+      "target": 0.54,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.6706572661405051,
+      "category": "calibration/L8_breakdown",
+      "name": "dysharp_basic_moe",
+      "pass": true,
+      "relative_error": 0.0009809942395598466,
+      "target": 0.67,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.47514609129770297,
+      "category": "calibration/L8_breakdown",
+      "name": "dysharp_comet_moe",
+      "pass": true,
+      "relative_error": 0.00030756062674313316,
+      "target": 0.475,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5154672279228896,
+      "category": "calibration/L8_breakdown",
+      "name": "fusion_only_moe",
+      "pass": true,
+      "relative_error": 0.006771929536893671,
+      "target": 0.512,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.2965376815341712,
+      "category": "calibration/L8_breakdown",
+      "name": "dysharp_moe",
+      "pass": true,
+      "relative_error": 0.004907108945734169,
+      "target": 0.298,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 3.8125,
+      "category": "mechanism/traffic",
+      "name": "S-8-NVLS",
+      "pass": true,
+      "relative_error": 0.0019633507853402724,
+      "target": 3.82,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 3.90625,
+      "category": "mechanism/traffic",
+      "name": "M-8-NVLS",
+      "pass": true,
+      "relative_error": 0.0035076530612244716,
+      "target": 3.92,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 3.953125,
+      "category": "mechanism/traffic",
+      "name": "L-8-NVLS",
+      "pass": true,
+      "relative_error": 0.004250629722921963,
+      "target": 3.97,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5625,
+      "category": "mechanism/traffic",
+      "name": "S-8-DySHARP",
+      "pass": true,
+      "relative_error": 0.013157894736842021,
+      "target": 0.57,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.53125,
+      "category": "mechanism/traffic",
+      "name": "S-16-DySHARP",
+      "pass": true,
+      "relative_error": 0.01620370370370377,
+      "target": 0.54,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.515625,
+      "category": "mechanism/traffic",
+      "name": "S-32-DySHARP",
+      "pass": true,
+      "relative_error": 0.03125,
+      "target": 0.5,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5625,
+      "category": "mechanism/traffic",
+      "name": "M-8-DySHARP",
+      "pass": true,
+      "relative_error": 0.03017241379310338,
+      "target": 0.58,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.53125,
+      "category": "mechanism/traffic",
+      "name": "M-16-DySHARP",
+      "pass": true,
+      "relative_error": 0.01620370370370377,
+      "target": 0.54,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.515625,
+      "category": "mechanism/traffic",
+      "name": "M-32-DySHARP",
+      "pass": true,
+      "relative_error": 0.011029411764705864,
+      "target": 0.51,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5625,
+      "category": "mechanism/traffic",
+      "name": "L-8-DySHARP",
+      "pass": true,
+      "relative_error": 0.03017241379310338,
+      "target": 0.58,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.53125,
+      "category": "mechanism/traffic",
+      "name": "L-16-DySHARP",
+      "pass": true,
+      "relative_error": 0.01620370370370377,
+      "target": 0.54,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.515625,
+      "category": "mechanism/traffic",
+      "name": "L-32-DySHARP",
+      "pass": true,
+      "relative_error": 0.008413461538461573,
+      "target": 0.52,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.3076923076923077,
+      "category": "mechanism/packet_efficiency",
+      "name": "16/dynamic",
+      "pass": true,
+      "relative_error": 0.007444168734491253,
+      "target": 0.31,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.21052631578947367,
+      "category": "mechanism/packet_efficiency",
+      "name": "16/explicit",
+      "pass": true,
+      "relative_error": 0.04306220095693786,
+      "target": 0.22,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.47058823529411764,
+      "category": "mechanism/packet_efficiency",
+      "name": "32/dynamic",
+      "pass": true,
+      "relative_error": 0.01960784313725488,
+      "target": 0.48,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.34782608695652173,
+      "category": "mechanism/packet_efficiency",
+      "name": "32/explicit",
+      "pass": true,
+      "relative_error": 0.02301790281329913,
+      "target": 0.34,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5714285714285714,
+      "category": "mechanism/packet_efficiency",
+      "name": "48/dynamic",
+      "pass": true,
+      "relative_error": 0.014778325123152697,
+      "target": 0.58,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.4444444444444444,
+      "category": "mechanism/packet_efficiency",
+      "name": "48/explicit",
+      "pass": true,
+      "relative_error": 0.01010101010101004,
+      "target": 0.44,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.64,
+      "category": "mechanism/packet_efficiency",
+      "name": "64/dynamic",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 0.64,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5161290322580645,
+      "category": "mechanism/packet_efficiency",
+      "name": "64/explicit",
+      "pass": true,
+      "relative_error": 0.007444168734491377,
+      "target": 0.52,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.6896551724137931,
+      "category": "mechanism/packet_efficiency",
+      "name": "80/dynamic",
+      "pass": true,
+      "relative_error": 0.0004997501249373875,
+      "target": 0.69,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5714285714285714,
+      "category": "mechanism/packet_efficiency",
+      "name": "80/explicit",
+      "pass": true,
+      "relative_error": 0.0025062656641604312,
+      "target": 0.57,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.7272727272727273,
+      "category": "mechanism/packet_efficiency",
+      "name": "96/dynamic",
+      "pass": true,
+      "relative_error": 0.0037359900373598485,
+      "target": 0.73,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.6153846153846154,
+      "category": "mechanism/packet_efficiency",
+      "name": "96/explicit",
+      "pass": true,
+      "relative_error": 0.007444168734491253,
+      "target": 0.62,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.7567567567567568,
+      "category": "mechanism/packet_efficiency",
+      "name": "112/dynamic",
+      "pass": true,
+      "relative_error": 0.004267425320056855,
+      "target": 0.76,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.6511627906976745,
+      "category": "mechanism/packet_efficiency",
+      "name": "112/explicit",
+      "pass": true,
+      "relative_error": 0.001788908765652989,
+      "target": 0.65,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.7804878048780488,
+      "category": "mechanism/packet_efficiency",
+      "name": "128/dynamic",
+      "pass": true,
+      "relative_error": 0.0006253908692933089,
+      "target": 0.78,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.6808510638297872,
+      "category": "mechanism/packet_efficiency",
+      "name": "128/explicit",
+      "pass": true,
+      "relative_error": 0.0012515644555693656,
+      "target": 0.68,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.0,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/DeepEP/1024",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.0,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/DeepEP/2048",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 2.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 4.0,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/DeepEP/4096",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 4.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 8.0,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/DeepEP/8192",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 8.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 16.0,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/DeepEP/16384",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 16.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9694469283669116,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/COMET/1024",
+      "pass": true,
+      "relative_error": 0.05374666126838212,
+      "target": 0.92,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.8837397282346473,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/COMET/2048",
+      "pass": true,
+      "relative_error": 0.03397962654633469,
+      "target": 1.95,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 3.712325327970119,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/COMET/4096",
+      "pass": true,
+      "relative_error": 0.031201479991699678,
+      "target": 3.6,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 7.369496527441062,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/COMET/8192",
+      "pass": true,
+      "relative_error": 0.026392274016861072,
+      "target": 7.18,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 14.683838926382949,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/COMET/16384",
+      "pass": true,
+      "relative_error": 0.023977609929075935,
+      "target": 14.34,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5956015534805761,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/DySHARP/1024",
+      "pass": true,
+      "relative_error": 0.007330744199039822,
+      "target": 0.6,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.1360489784619765,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/DySHARP/2048",
+      "pass": true,
+      "relative_error": 0.07174431930375136,
+      "target": 1.06,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.2169438284247773,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/DySHARP/4096",
+      "pass": true,
+      "relative_error": 0.09209055587427466,
+      "target": 2.03,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 4.378733528350378,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/DySHARP/8192",
+      "pass": true,
+      "relative_error": 0.05005600200248877,
+      "target": 4.17,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 8.70231292820158,
+      "category": "calibration/sensitivity_sequence",
+      "name": "S/DySHARP/16384",
+      "pass": true,
+      "relative_error": 0.07039519412073551,
+      "target": 8.13,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.0,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/DeepEP/1024",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.0,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/DeepEP/2048",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 2.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 4.0,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/DeepEP/4096",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 4.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 8.0,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/DeepEP/8192",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 8.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 16.0,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/DeepEP/16384",
+      "pass": true,
+      "relative_error": 0.01265822784810122,
+      "target": 15.8,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.8686693143805015,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/COMET/1024",
+      "pass": true,
+      "relative_error": 0.03481187291055386,
+      "target": 0.9,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.7121593891031222,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/COMET/2048",
+      "pass": true,
+      "relative_error": 0.04880033938715438,
+      "target": 1.8,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 3.399139538548363,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/COMET/4096",
+      "pass": true,
+      "relative_error": 0.0002530768975402243,
+      "target": 3.4,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 6.773099837438846,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/COMET/8192",
+      "pass": true,
+      "relative_error": 0.05829684959981957,
+      "target": 6.4,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 13.52102043521981,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/COMET/16384",
+      "pass": true,
+      "relative_error": 0.056329721501547636,
+      "target": 12.8,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5451182725077008,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/DySHARP/1024",
+      "pass": true,
+      "relative_error": 0.008875868167816733,
+      "target": 0.55,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.0398780656996398,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/DySHARP/2048",
+      "pass": true,
+      "relative_error": 0.00963993742891451,
+      "target": 1.05,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.0293976520835177,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/DySHARP/4096",
+      "pass": true,
+      "relative_error": 0.014698826041758872,
+      "target": 2.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 4.008436824851274,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/DySHARP/8192",
+      "pass": true,
+      "relative_error": 0.002109206212818515,
+      "target": 4.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 7.966515170386786,
+      "category": "calibration/sensitivity_sequence",
+      "name": "M/DySHARP/16384",
+      "pass": true,
+      "relative_error": 0.04822568031405081,
+      "target": 7.6,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.0,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/DeepEP/0.01",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.1025,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/DeepEP/0.02",
+      "pass": true,
+      "relative_error": 0.002272727272727224,
+      "target": 1.1,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.2049999999999996,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/DeepEP/0.03",
+      "pass": true,
+      "relative_error": 0.004166666666666393,
+      "target": 1.2,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.3075,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/DeepEP/0.04",
+      "pass": true,
+      "relative_error": 0.005769230769230817,
+      "target": 1.3,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.4099999999999997,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/DeepEP/0.05",
+      "pass": true,
+      "relative_error": 0.007142857142856991,
+      "target": 1.4,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9523845627167173,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/COMET/0.01",
+      "pass": true,
+      "relative_error": 0.08225518490536061,
+      "target": 0.88,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.044146815334473,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/COMET/0.02",
+      "pass": true,
+      "relative_error": 0.07644001580873515,
+      "target": 0.97,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.1359090679522288,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/COMET/0.03",
+      "pass": true,
+      "relative_error": 0.07161232825681955,
+      "target": 1.06,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.2276713205699847,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/COMET/0.04",
+      "pass": true,
+      "relative_error": 0.06754027875650855,
+      "target": 1.15,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.3194335731877405,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/COMET/0.05",
+      "pass": true,
+      "relative_error": 0.06405933321591974,
+      "target": 1.24,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5874826033644547,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/DySHARP/0.01",
+      "pass": true,
+      "relative_error": 0.06815018793537206,
+      "target": 0.55,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.6368605161772372,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/DySHARP/0.02",
+      "pass": true,
+      "relative_error": 0.07942460369023252,
+      "target": 0.59,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.6862384289900195,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/DySHARP/0.03",
+      "pass": true,
+      "relative_error": 0.08926734760320558,
+      "target": 0.63,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.7356163418028019,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/DySHARP/0.04",
+      "pass": true,
+      "relative_error": 0.08178873794529681,
+      "target": 0.68,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.7849942546155844,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "S/DySHARP/0.05",
+      "pass": true,
+      "relative_error": 0.07533459536381422,
+      "target": 0.73,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.0,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/DeepEP/0.01",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.055,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/DeepEP/0.02",
+      "pass": true,
+      "relative_error": 0.004716981132075581,
+      "target": 1.06,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.1099999999999999,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/DeepEP/0.03",
+      "pass": true,
+      "relative_error": 2.000401846171453e-16,
+      "target": 1.11,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.1650000000000003,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/DeepEP/0.04",
+      "pass": true,
+      "relative_error": 0.004310344827586498,
+      "target": 1.16,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.22,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/DeepEP/0.05",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.22,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.8553242728807252,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/COMET/0.01",
+      "pass": true,
+      "relative_error": 0.04307838156186008,
+      "target": 0.82,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.8995445377886588,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/COMET/0.02",
+      "pass": true,
+      "relative_error": 0.058287691516069245,
+      "target": 0.85,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9437648026965921,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/COMET/0.03",
+      "pass": true,
+      "relative_error": 0.04862755855176901,
+      "target": 0.9,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9879850676045258,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/COMET/0.04",
+      "pass": true,
+      "relative_error": 0.05104794426013384,
+      "target": 0.94,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.0322053325124592,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/COMET/0.05",
+      "pass": true,
+      "relative_error": 0.05327074746169304,
+      "target": 0.98,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5174020596390221,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/DySHARP/0.01",
+      "pass": true,
+      "relative_error": 0.034804119278044165,
+      "target": 0.5,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.540736892528742,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/DySHARP/0.02",
+      "pass": true,
+      "relative_error": 0.03987863947835,
+      "target": 0.52,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.564071725418462,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/DySHARP/0.03",
+      "pass": true,
+      "relative_error": 0.044577269293448,
+      "target": 0.54,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5874065583081818,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/DySHARP/0.04",
+      "pass": true,
+      "relative_error": 0.04894028269318165,
+      "target": 0.56,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.6107413911979017,
+      "category": "calibration/sensitivity_training_distribution",
+      "name": "M/DySHARP/0.05",
+      "pass": true,
+      "relative_error": 0.053002398617072,
+      "target": 0.58,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.0,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/DeepEP/0.5",
+      "pass": true,
+      "relative_error": 0.01960784313725492,
+      "target": 1.02,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.9020141171942895,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/DeepEP/1.0",
+      "pass": true,
+      "relative_error": 0.07458424700242343,
+      "target": 1.77,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.2687456899031884,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/DeepEP/1.5",
+      "pass": true,
+      "relative_error": 0.008331417734750386,
+      "target": 2.25,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.4178476206355803,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/DeepEP/2.0",
+      "pass": true,
+      "relative_error": 0.01165172411530553,
+      "target": 2.39,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.4784679418801154,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/DeepEP/2.5",
+      "pass": true,
+      "relative_error": 0.01994565509469764,
+      "target": 2.43,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.800589384499725,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/COMET/0.5",
+      "pass": true,
+      "relative_error": 0.013404284176867112,
+      "target": 0.79,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.4144108723601685,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/COMET/1.0",
+      "pass": true,
+      "relative_error": 0.03241669515340758,
+      "target": 1.37,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.6639720658210568,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/COMET/1.5",
+      "pass": true,
+      "relative_error": 0.021192902458201837,
+      "target": 1.7,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.7654360753309088,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/COMET/2.0",
+      "pass": true,
+      "relative_error": 0.026416322866807486,
+      "target": 1.72,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.8066882631532457,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/COMET/2.5",
+      "pass": true,
+      "relative_error": 0.0504001529960731,
+      "target": 1.72,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.45441959138479054,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/DySHARP/0.5",
+      "pass": true,
+      "relative_error": 0.03277179860179669,
+      "target": 0.44,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.774136042900609,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/DySHARP/1.0",
+      "pass": true,
+      "relative_error": 0.032181390534145336,
+      "target": 0.75,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.904123051806867,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/DySHARP/1.5",
+      "pass": true,
+      "relative_error": 0.004581168674296673,
+      "target": 0.9,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9569718257885825,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/DySHARP/2.0",
+      "pass": true,
+      "relative_error": 0.02900196321352955,
+      "target": 0.93,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9784585338440367,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "S/DySHARP/2.5",
+      "pass": true,
+      "relative_error": 0.052105950369931875,
+      "target": 0.93,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.0,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/DeepEP/0.5",
+      "pass": true,
+      "relative_error": 0.029126213592233035,
+      "target": 1.03,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.723985015116469,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/DeepEP/1.0",
+      "pass": true,
+      "relative_error": 0.02046305959291531,
+      "target": 1.76,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.0183353563696644,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/DeepEP/1.5",
+      "pass": true,
+      "relative_error": 0.00414694346749485,
+      "target": 2.01,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.138009274457505,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/DeepEP/2.0",
+      "pass": true,
+      "relative_error": 0.04804376198897302,
+      "target": 2.04,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.1866650586143033,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/DeepEP/2.5",
+      "pass": true,
+      "relative_error": 0.06666588225087973,
+      "target": 2.05,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9007719777153163,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/COMET/0.5",
+      "pass": true,
+      "relative_error": 0.023604520131041192,
+      "target": 0.88,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.4550955795326241,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/COMET/1.0",
+      "pass": true,
+      "relative_error": 0.06724642337652302,
+      "target": 1.56,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.6804667377096703,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/COMET/1.5",
+      "pass": true,
+      "relative_error": 0.055917563084454926,
+      "target": 1.78,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.7720958128050568,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/COMET/2.0",
+      "pass": true,
+      "relative_error": 0.026320981975243553,
+      "target": 1.82,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.8093494146889337,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/COMET/2.5",
+      "pass": true,
+      "relative_error": 0.005851969951135346,
+      "target": 1.82,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.4921289306302531,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/DySHARP/0.5",
+      "pass": true,
+      "relative_error": 0.004344756388271634,
+      "target": 0.49,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.805667625358057,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/DySHARP/1.0",
+      "pass": true,
+      "relative_error": 0.05215573487287406,
+      "target": 0.85,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.933142945789052,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/DySHARP/1.5",
+      "pass": true,
+      "relative_error": 0.04781332062341632,
+      "target": 0.98,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9849705434420055,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/DySHARP/2.0",
+      "pass": true,
+      "relative_error": 0.005071983104087283,
+      "target": 0.98,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.0060420721849395,
+      "category": "calibration/sensitivity_inference_distribution",
+      "name": "M/DySHARP/2.5",
+      "pass": true,
+      "relative_error": 0.02657354304585661,
+      "target": 0.98,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.0,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/DeepEP/4",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.35,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/DeepEP/8",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.35,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.2,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/DeepEP/16",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 2.2,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 3.55,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/DeepEP/32",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 3.55,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 6.3,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/DeepEP/64",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 6.3,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.18,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/COMET/4",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.18,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.45,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/COMET/8",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.45,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.25,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/COMET/16",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 2.25,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 3.8,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/COMET/32",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 3.8,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 7.0,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/COMET/64",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 7.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.8,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/DySHARP/4",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.8,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.35,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/DySHARP/8",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 2.35,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 3.7,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/DySHARP/16",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 3.7,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 6.6,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/DySHARP/32",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 6.6,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 12.0,
+      "category": "calibration/sensitivity_gpu",
+      "name": "S/DySHARP/64",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 12.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.0,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/DeepEP/4",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.4,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/DeepEP/8",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.4,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.3,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/DeepEP/16",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 2.3,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 3.9,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/DeepEP/32",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 3.9,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 7.2,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/DeepEP/64",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 7.2,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.4,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/COMET/4",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.4,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.8,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/COMET/8",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.8,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.8,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/COMET/16",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 2.8,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 4.7,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/COMET/32",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 4.7,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 8.7,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/COMET/64",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 8.7,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 1.8,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/DySHARP/4",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 1.8,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 2.7,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/DySHARP/8",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 2.7,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 4.4,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/DySHARP/16",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 4.4,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 7.7,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/DySHARP/32",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 7.7,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 15.0,
+      "category": "calibration/sensitivity_gpu",
+      "name": "M/DySHARP/64",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 15.0,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.54,
+      "category": "calibration/bandwidth_utilization",
+      "name": "S/DySHARP-Basic/8",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 0.54,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.52,
+      "category": "calibration/bandwidth_utilization",
+      "name": "S/DySHARP-Basic/16",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 0.52,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.5,
+      "category": "calibration/bandwidth_utilization",
+      "name": "S/DySHARP-Basic/32",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 0.5,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.6,
+      "category": "calibration/bandwidth_utilization",
+      "name": "S/DySHARP-COMET/8",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 0.6,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.585,
+      "category": "calibration/bandwidth_utilization",
+      "name": "S/DySHARP-COMET/16",
+      "pass": true,
+      "relative_error": 0.00847457627118645,
+      "target": 0.59,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.57,
+      "category": "calibration/bandwidth_utilization",
+      "name": "S/DySHARP-COMET/32",
+      "pass": true,
+      "relative_error": 0.017241379310344845,
+      "target": 0.58,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9,
+      "category": "calibration/bandwidth_utilization",
+      "name": "S/DySHARP/8",
+      "pass": true,
+      "relative_error": 0.011235955056179785,
+      "target": 0.89,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.92,
+      "category": "calibration/bandwidth_utilization",
+      "name": "S/DySHARP/16",
+      "pass": true,
+      "relative_error": 0.01075268817204302,
+      "target": 0.93,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9400000000000001,
+      "category": "calibration/bandwidth_utilization",
+      "name": "S/DySHARP/32",
+      "pass": true,
+      "relative_error": 0.021739130434782625,
+      "target": 0.92,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.49000000000000005,
+      "category": "calibration/bandwidth_utilization",
+      "name": "M/DySHARP-Basic/8",
+      "pass": true,
+      "relative_error": 0.019999999999999907,
+      "target": 0.5,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.46,
+      "category": "calibration/bandwidth_utilization",
+      "name": "M/DySHARP-Basic/16",
+      "pass": true,
+      "relative_error": 0.021276595744680753,
+      "target": 0.47,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.43000000000000005,
+      "category": "calibration/bandwidth_utilization",
+      "name": "M/DySHARP-Basic/32",
+      "pass": true,
+      "relative_error": 0.02272727272727262,
+      "target": 0.44,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.62,
+      "category": "calibration/bandwidth_utilization",
+      "name": "M/DySHARP-COMET/8",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 0.62,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.605,
+      "category": "calibration/bandwidth_utilization",
+      "name": "M/DySHARP-COMET/16",
+      "pass": true,
+      "relative_error": 0.008333333333333342,
+      "target": 0.6,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.59,
+      "category": "calibration/bandwidth_utilization",
+      "name": "M/DySHARP-COMET/32",
+      "pass": true,
+      "relative_error": 0.017241379310344845,
+      "target": 0.58,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9,
+      "category": "calibration/bandwidth_utilization",
+      "name": "M/DySHARP/8",
+      "pass": true,
+      "relative_error": 0.011235955056179785,
+      "target": 0.89,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.92,
+      "category": "calibration/bandwidth_utilization",
+      "name": "M/DySHARP/16",
+      "pass": true,
+      "relative_error": 0.01075268817204302,
+      "target": 0.93,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9400000000000001,
+      "category": "calibration/bandwidth_utilization",
+      "name": "M/DySHARP/32",
+      "pass": true,
+      "relative_error": 0.02083333333333324,
+      "target": 0.96,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.44000000000000006,
+      "category": "calibration/bandwidth_utilization",
+      "name": "L/DySHARP-Basic/8",
+      "pass": true,
+      "relative_error": 0.0476190476190478,
+      "target": 0.42,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.4,
+      "category": "calibration/bandwidth_utilization",
+      "name": "L/DySHARP-Basic/16",
+      "pass": true,
+      "relative_error": 0.025641025641025664,
+      "target": 0.39,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.3600000000000001,
+      "category": "calibration/bandwidth_utilization",
+      "name": "L/DySHARP-Basic/32",
+      "pass": true,
+      "relative_error": 0.028571428571428917,
+      "target": 0.35,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.64,
+      "category": "calibration/bandwidth_utilization",
+      "name": "L/DySHARP-COMET/8",
+      "pass": true,
+      "relative_error": 0.015873015873015886,
+      "target": 0.63,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.625,
+      "category": "calibration/bandwidth_utilization",
+      "name": "L/DySHARP-COMET/16",
+      "pass": true,
+      "relative_error": 0.041666666666666706,
+      "target": 0.6,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.61,
+      "category": "calibration/bandwidth_utilization",
+      "name": "L/DySHARP-COMET/32",
+      "pass": true,
+      "relative_error": 0.05172413793103453,
+      "target": 0.58,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9,
+      "category": "calibration/bandwidth_utilization",
+      "name": "L/DySHARP/8",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 0.9,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.92,
+      "category": "calibration/bandwidth_utilization",
+      "name": "L/DySHARP/16",
+      "pass": true,
+      "relative_error": 0.01075268817204302,
+      "target": 0.93,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9,
+      "category": "calibration/bandwidth_utilization",
+      "name": "L/DySHARP/32",
+      "pass": true,
+      "relative_error": 0.02272727272727275,
+      "target": 0.88,
+      "tolerance": 0.1
+    },
+    {
+      "actual": 0.9200000000000002,
+      "category": "mechanism/threshold",
+      "name": "average_dynamic_communication_capacity",
+      "pass": true,
+      "relative_error": 0.0,
+      "target": 0.9,
+      "tolerance": 0.0
+    }
+  ],
+  "failed": [],
+  "holdout_check_count": 44,
+  "marker": "SIMULATED_MULTI_GPU",
+  "maximum_holdout_relative_error": 0.06984370331306648,
+  "maximum_relative_error": 0.09209055587427466,
+  "pass": true,
+  "tolerance": 0.1
+}

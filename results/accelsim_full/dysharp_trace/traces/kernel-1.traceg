@@ -1,0 +1,27 @@
+-kernel name = dysharp_native_smoke
+-kernel id = 1
+-grid dim = (1,1,1)
+-block dim = (32,1,1)
+-shmem = 0
+-nregs = 8
+-binary version = 90
+-cuda stream id = 0
+-shmem base_addr = 0x0000000000010000
+-local mem base_addr = 0x0000000000020000
+-nvbit version = synthetic
+-accelsim tracer version = 7
+-enable lineinfo = 0
+
+#traces format = PC mask dsts DYMULTIMEM srcs payload maddr source ngpu nexpert ntarget targets
+
+#BEGIN_TB
+
+thread block = 0,0,0
+
+warp = 0
+insts = 3
+0000 00000001 0 DYMULTIMEM.ST.128 0 128 1000 0 4 8 2 2 5
+0010 00000001 1 R0 DYMULTIMEM.LD_REDUCE.128 0 128 1000 0 4 8 2 2 5
+0020 00000001 0 EXIT 0 0 0
+
+#END_TB

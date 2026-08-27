@@ -1,0 +1,11 @@
+{
+  "binary": "/workspace/MoEComm/third_party/accel-sim-framework/gpu-simulator/bin/release/accel-sim.out",
+  "binary_bytes": 4458432,
+  "build_dir": "/workspace/MoEComm/third_party/accel-sim-framework/gpu-simulator/build/full-release",
+  "dysharp_object_present": true,
+  "dysharp_symbols_in_binary": true,
+  "marker": "FULL_ACCEL_SIM_BUILD",
+  "python_module_import": "PASS",
+  "startup_output_prefix": "\n\nGPGPU-Sim ** ERROR: Unknown Option: '--help' \nAccel-Sim [build accelsim-commit-d930ad6_modified_7.0_26-08-27-16-18-35]\n\n        *** GPGPU-Sim Simulator Version 4.2.0  [build gpgpu-sim_git-commit-213ab663_modified_2.0.] ***\n\n\nDYSHARP_NATIVE_INSTRUCTIONS = 0\nDYSHARP_NATIVE_STORES = 0\nDYSHARP_NATIVE_LOAD_REDUCES = 0\nDYSHARP_NATIVE_TARGETS = 0\nDYSHARP_NATIVE_REQUEST_FLITS = 0\nDYSHARP_NATIVE_RESPONSE_FLITS = 0\nDYSHARP_NATIVE_AL_MAPPINGS = 0\nDYSHARP_NATIVE_AL_TLB_HITS = 0\nDYSHARP_NATIVE_AL_TLB_MISSES = 0\nDYSHARP_NATIVE_LAST_CYCLE = 0\nDYSHARP_NATIVE_PERSISTENT_TASKS = 0\nDYSHARP_NATIVE_MULTIMEMQ_MAX = 0\nDYSHARP_NATIVE_TARGET_FETCHES = 0\nDYSHARP_NATIVE_LAST_VADDR = 0\n",
+  "status": "PASS"
+}

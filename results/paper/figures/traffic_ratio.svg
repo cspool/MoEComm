@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="640" y="34" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold">Interconnect traffic volume</text>
+<line x1="90" y1="455.00" x2="1255" y2="455.00" stroke="#dddddd"/>
+<text x="82" y="460.00" text-anchor="end" font-family="sans-serif" font-size="14">0.0</text>
+<line x1="90" y1="382.00" x2="1255" y2="382.00" stroke="#dddddd"/>
+<text x="82" y="387.00" text-anchor="end" font-family="sans-serif" font-size="14">0.9</text>
+<line x1="90" y1="309.00" x2="1255" y2="309.00" stroke="#dddddd"/>
+<text x="82" y="314.00" text-anchor="end" font-family="sans-serif" font-size="14">1.8</text>
+<line x1="90" y1="236.00" x2="1255" y2="236.00" stroke="#dddddd"/>
+<text x="82" y="241.00" text-anchor="end" font-family="sans-serif" font-size="14">2.7</text>
+<line x1="90" y1="163.00" x2="1255" y2="163.00" stroke="#dddddd"/>
+<text x="82" y="168.00" text-anchor="end" font-family="sans-serif" font-size="14">3.6</text>
+<line x1="90" y1="90.00" x2="1255" y2="90.00" stroke="#dddddd"/>
+<text x="82" y="95.00" text-anchor="end" font-family="sans-serif" font-size="14">4.5</text>
+<rect x="102.94" y="373.89" width="33.52" height="81.11" fill="#44536a" stroke="#222" stroke-width="1"/>
+<rect x="137.46" y="145.76" width="33.52" height="309.24" fill="#a7a7a7" stroke="#222" stroke-width="1"/>
+<rect x="171.98" y="409.38" width="33.52" height="45.62" fill="#3b70bf" stroke="#222" stroke-width="1"/>
+<text x="154.72" y="479" text-anchor="middle" font-family="sans-serif" font-size="14">S-8</text>
+<rect x="232.39" y="373.89" width="33.52" height="81.11" fill="#44536a" stroke="#222" stroke-width="1"/>
+<rect x="266.91" y="286.59" width="33.52" height="168.41" fill="#a7a7a7" stroke="#222" stroke-width="1"/>
+<rect x="301.43" y="411.91" width="33.52" height="43.09" fill="#3b70bf" stroke="#222" stroke-width="1"/>
+<text x="284.17" y="479" text-anchor="middle" font-family="sans-serif" font-size="14">S-16</text>
+<rect x="361.83" y="373.89" width="33.52" height="81.11" fill="#44536a" stroke="#222" stroke-width="1"/>
+<rect x="396.35" y="350.11" width="33.52" height="104.89" fill="#a7a7a7" stroke="#222" stroke-width="1"/>
+<rect x="430.87" y="413.18" width="33.52" height="41.82" fill="#3b70bf" stroke="#222" stroke-width="1"/>
+<text x="413.61" y="479" text-anchor="middle" font-family="sans-serif" font-size="14">S-32</text>
+<rect x="491.28" y="373.89" width="33.52" height="81.11" fill="#44536a" stroke="#222" stroke-width="1"/>
+<rect x="525.80" y="138.16" width="33.52" height="316.84" fill="#a7a7a7" stroke="#222" stroke-width="1"/>
+<rect x="560.31" y="409.38" width="33.52" height="45.62" fill="#3b70bf" stroke="#222" stroke-width="1"/>
+<text x="543.06" y="479" text-anchor="middle" font-family="sans-serif" font-size="14">M-8</text>
+<rect x="620.72" y="373.89" width="33.52" height="81.11" fill="#44536a" stroke="#222" stroke-width="1"/>
+<rect x="655.24" y="282.79" width="33.52" height="172.21" fill="#a7a7a7" stroke="#222" stroke-width="1"/>
+<rect x="689.76" y="411.91" width="33.52" height="43.09" fill="#3b70bf" stroke="#222" stroke-width="1"/>
+<text x="672.50" y="479" text-anchor="middle" font-family="sans-serif" font-size="14">M-16</text>
+<rect x="750.17" y="373.89" width="33.52" height="81.11" fill="#44536a" stroke="#222" stroke-width="1"/>
+<rect x="784.69" y="348.21" width="33.52" height="106.79" fill="#a7a7a7" stroke="#222" stroke-width="1"/>
+<rect x="819.20" y="413.18" width="33.52" height="41.82" fill="#3b70bf" stroke="#222" stroke-width="1"/>
+<text x="801.94" y="479" text-anchor="middle" font-family="sans-serif" font-size="14">M-32</text>
+<rect x="879.61" y="373.89" width="33.52" height="81.11" fill="#44536a" stroke="#222" stroke-width="1"/>
+<rect x="914.13" y="134.36" width="33.52" height="320.64" fill="#a7a7a7" stroke="#222" stroke-width="1"/>
+<rect x="948.65" y="409.38" width="33.52" height="45.62" fill="#3b70bf" stroke="#222" stroke-width="1"/>
+<text x="931.39" y="479" text-anchor="middle" font-family="sans-serif" font-size="14">L-8</text>
+<rect x="1009.06" y="373.89" width="33.52" height="81.11" fill="#44536a" stroke="#222" stroke-width="1"/>
+<rect x="1043.57" y="280.89" width="33.52" height="174.11" fill="#a7a7a7" stroke="#222" stroke-width="1"/>
+<rect x="1078.09" y="411.91" width="33.52" height="43.09" fill="#3b70bf" stroke="#222" stroke-width="1"/>
+<text x="1060.83" y="479" text-anchor="middle" font-family="sans-serif" font-size="14">L-16</text>
+<rect x="1138.50" y="373.89" width="33.52" height="81.11" fill="#44536a" stroke="#222" stroke-width="1"/>
+<rect x="1173.02" y="347.26" width="33.52" height="107.74" fill="#a7a7a7" stroke="#222" stroke-width="1"/>
+<rect x="1207.54" y="413.18" width="33.52" height="41.82" fill="#3b70bf" stroke="#222" stroke-width="1"/>
+<text x="1190.28" y="479" text-anchor="middle" font-family="sans-serif" font-size="14">L-32</text>
+<line x1="90" y1="455" x2="1255" y2="455" stroke="#111" stroke-width="2"/>
+<text transform="translate(24,272) rotate(-90)" text-anchor="middle" font-family="sans-serif" font-size="17">Traffic normalized to DeepEP</text>
+<rect x="90.00" y="47" width="16" height="12" fill="#44536a" stroke="#222"/>
+<text x="111.00" y="58" font-family="sans-serif" font-size="13">DeepEP</text>
+<rect x="478.33" y="47" width="16" height="12" fill="#a7a7a7" stroke="#222"/>
+<text x="499.33" y="58" font-family="sans-serif" font-size="13">NVLS</text>
+<rect x="866.67" y="47" width="16" height="12" fill="#3b70bf" stroke="#222"/>
+<text x="887.67" y="58" font-family="sans-serif" font-size="13">DySHARP</text>
+<text x="1255" y="548" text-anchor="end" fill="#888" font-family="monospace" font-size="12">SIMULATED_MULTI_GPU</text>
+</svg>

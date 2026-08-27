@@ -1,0 +1,15 @@
+{
+  "attention": 0.29798654921826445,
+  "deepep_communication": 0.49402283924683954,
+  "deepep_gemm": 0.20799061153489598,
+  "marker": "SIMULATED_MULTI_GPU",
+  "method_moe": {
+    "COMET": 0.5158974462712631,
+    "DeepEP": 0.7020134507817356,
+    "DySHARP": 0.2965376815341712,
+    "DySHARP-Basic": 0.6706572661405051,
+    "DySHARP-COMET": 0.47514609129770297,
+    "Fusion-Only": 0.5154672279228896
+  },
+  "normalization": "DeepEP end-to-end L-8"
+}

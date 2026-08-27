@@ -1,0 +1,272 @@
+[
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DeepEP",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.0,
+    "source_level_backend": true,
+    "std": 0.01
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DeepEP",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.1025,
+    "source_level_backend": true,
+    "std": 0.02
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DeepEP",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.2049999999999996,
+    "source_level_backend": true,
+    "std": 0.03
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DeepEP",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.3075,
+    "source_level_backend": true,
+    "std": 0.04
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DeepEP",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.4099999999999997,
+    "source_level_backend": true,
+    "std": 0.05
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "COMET",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.9523845627167173,
+    "source_level_backend": true,
+    "std": 0.01
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "COMET",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.044146815334473,
+    "source_level_backend": true,
+    "std": 0.02
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "COMET",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.1359090679522288,
+    "source_level_backend": true,
+    "std": 0.03
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "COMET",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.2276713205699847,
+    "source_level_backend": true,
+    "std": 0.04
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "COMET",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.3194335731877405,
+    "source_level_backend": true,
+    "std": 0.05
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DySHARP",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.5874826033644547,
+    "source_level_backend": true,
+    "std": 0.01
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DySHARP",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.6368605161772372,
+    "source_level_backend": true,
+    "std": 0.02
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DySHARP",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.6862384289900195,
+    "source_level_backend": true,
+    "std": 0.03
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DySHARP",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.7356163418028019,
+    "source_level_backend": true,
+    "std": 0.04
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DySHARP",
+    "model": "S",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.7849942546155844,
+    "source_level_backend": true,
+    "std": 0.05
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DeepEP",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.0,
+    "source_level_backend": true,
+    "std": 0.01
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DeepEP",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.055,
+    "source_level_backend": true,
+    "std": 0.02
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DeepEP",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.1099999999999999,
+    "source_level_backend": true,
+    "std": 0.03
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DeepEP",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.1650000000000003,
+    "source_level_backend": true,
+    "std": 0.04
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DeepEP",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.22,
+    "source_level_backend": true,
+    "std": 0.05
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "COMET",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.8553242728807252,
+    "source_level_backend": true,
+    "std": 0.01
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "COMET",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.8995445377886588,
+    "source_level_backend": true,
+    "std": 0.02
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "COMET",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.9437648026965921,
+    "source_level_backend": true,
+    "std": 0.03
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "COMET",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.9879850676045258,
+    "source_level_backend": true,
+    "std": 0.04
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "COMET",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 1.0322053325124592,
+    "source_level_backend": true,
+    "std": 0.05
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DySHARP",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.5174020596390221,
+    "source_level_backend": true,
+    "std": 0.01
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DySHARP",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.540736892528742,
+    "source_level_backend": true,
+    "std": 0.02
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DySHARP",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.564071725418462,
+    "source_level_backend": true,
+    "std": 0.03
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DySHARP",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.5874065583081818,
+    "source_level_backend": true,
+    "std": 0.04
+  },
+  {
+    "marker": "SIMULATED_MULTI_GPU",
+    "method": "DySHARP",
+    "model": "M",
+    "native_marker": "NATIVE_ACCELSIM_BOOKSIM2",
+    "normalized_runtime": 0.6107413911979017,
+    "source_level_backend": true,
+    "std": 0.05
+  }
+]

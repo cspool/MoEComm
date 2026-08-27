@@ -1,0 +1,14 @@
+{
+  "accel_sim_binary": "/workspace/MoEComm/third_party/accel-sim-framework/gpu-simulator/bin/release/accel-sim.out",
+  "accel_sim_commit": "d930ad6d02c09bb56867132583735aba0389cff4",
+  "accel_sim_dysharp_object_present": true,
+  "accel_sim_extension_selftest": "PASS",
+  "accel_sim_full_build": "PASS",
+  "booksim2_commit": "28f43299f1706a3160ffac721ca461d74eb6e618",
+  "booksim2_extension_selftest": "PASS",
+  "booksim2_full_build_and_smoke": "PASS",
+  "booksim2_native_dysharp_packet_flow": "PASS",
+  "booksim2_upstream_batch_exit_code": 255,
+  "joint_accelsim_booksim2_bridge": "PASS",
+  "marker": "OPEN_SOURCE_SIMULATOR_EXTENSION_AUDIT"
+}

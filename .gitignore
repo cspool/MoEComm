@@ -1,0 +1,10 @@
+.env/
+__pycache__/
+*.py[cod]
+results/upstream_build/*_selftest
+results/upstream_build/dysharp_native_bridge
+results/calibration_4090/cuda_driver_bench
+results/native_paper/dysharp_paper_native
+third_party/booksim2/src/booksim
+third_party/booksim2/src/*.o
+third_party/booksim2/src/**/*.o

@@ -1,0 +1,9 @@
+make: Entering directory '/workspace/MoEComm/third_party/accel-sim-framework/gpu-simulator'
+/bin/sh: 1: /bin/nvcc: not found
+mkdir -p ../../../results/upstream_build/
+g++ -Wall -Wextra -O2 -std=c++17 -I./dysharp \
+	dysharp/dysharp_tracker.cc dysharp/dysharp_selftest.cc \
+	-o ../../../results/upstream_build/accelsim_dysharp_selftest
+../../../results/upstream_build/accelsim_dysharp_selftest
+ACCEL_SIM_DYSHARP_SELFTEST_PASS
+make: Leaving directory '/workspace/MoEComm/third_party/accel-sim-framework/gpu-simulator'
